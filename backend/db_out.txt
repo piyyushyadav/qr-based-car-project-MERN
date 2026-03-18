@@ -1,0 +1,16 @@
+﻿[dotenv@17.3.1] injecting env (4) from .env -- tip: ΓÜí∩╕Å secrets for agents: https://dotenvx.com/as2
+Connected to DB
+Found 7 users:
+Email: piyush@8787
+Email: test2@test.com
+Email: test1773831104111@example.com
+Email: test1773831230403@example.com
+Email: puppeteer1773832131421@test.com
+Email: puppeteer1773832163152@test.com
+Email: puppeteer1773832194819@test.com
+Vehicle 69b99d4396d552a9243bb9e6: owner=69b99d2d96d552a9243bb9df, qrId=5EE399, hasInfo=true
+info.plateNumber: up65 er 08211
+Vehicle 69ba83c0c943c200f5010b72: owner=69ba83c0c943c200f5010b6d, qrId=0D0C00, hasInfo=true
+info.plateNumber: TST-123
+Vehicle 69ba843f75996f6aa2a4f751: owner=69ba843e75996f6aa2a4f74b, qrId=FC3D2F, hasInfo=true
+info.plateNumber: TST-123
